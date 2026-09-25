@@ -10,8 +10,10 @@ Welcome to the awesome-chinese-folk-game wiki!
 ٩(๑>◡<๑)۶ B站游戏链接：
 https://www.bilibili.com/toy/weiming-jiuan/index.html?spm_id_from=333.40252.my_toys.toy_card.click
 
-<img width="1890" height="906" alt="ce759a36-caed-43c7-9bea-360b428d67c8" src="https://github.com/user-attachments/assets/426b2a90-488e-4961-b3f5-9fd3660e3562" />
+<img width="1721" height="504" alt="ce759a36-caed-43c7-9bea-360b428d67c8_副本" src="https://github.com/user-attachments/assets/0c3a0883-987f-4bce-89f8-b8c7e001abdc" />
 
+
+---
 
 这里是的完整说明文档。分两条线：**玩家线**告诉你怎么玩、怎么存档；**开发者线**告诉你怎么改代码、怎么写新案卷。
 
